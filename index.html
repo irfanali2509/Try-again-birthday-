@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Happy Birthday Yashra 🌙✨</title><style>*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 0,#2d4262,#152238 45%,#0d1727);color:#fff;font-family:Georgia,serif;overflow-x:hidden}
+button{font:inherit}.screen{display:none;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:45px 18px 80px;animation:fade .6s ease}
+.screen.active{display:flex}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.moon{position:fixed;right:7%;top:3%;font-size:70px;color:#f5e7ad;opacity:.9}.app{width:min(94vw,560px);margin:auto}
+.eyebrow{font:700 11px Arial;letter-spacing:3px;text-transform:uppercase;color:#e8cc82;margin-bottom:14px}
+h1{font-size:clamp(45px,12vw,70px);margin-bottom:18px}h2{font-size:clamp(30px,8vw,44px);margin-bottom:12px}
+.subtitle{font:15px/1.7 Arial;color:#d8deea}.hint{margin-top:20px;font:12px Arial;color:#b9c2d2}
+.balloons{display:flex;justify-content:center;gap:30px;margin:65px 0 10px}
+.balloon{width:68px;height:88px;border:0;border-radius:50%;cursor:pointer;box-shadow:inset -9px -12px 18px #0003,0 10px 25px #0004;transition:.4s}
+.b1{background:#e79aac}.b2{background:#b9d6ed;transform:translateY(-18px)}.b3{background:#e8d09a}
+.balloon.popped{opacity:0;transform:scale(.05) translateY(-40px);pointer-events:none}
+.cake{border:0;background:none;cursor:pointer;margin:65px 0 20px}.cake-emoji{font-size:112px}
+.gallery{width:100%;display:grid;gap:18px;margin:28px 0}.memory{background:#ffffff12;border:1px solid #ffffff20;border-radius:22px;overflow:hidden;text-align:left;box-shadow:0 16px 35px #0004}
+.memory video,.memory img{width:100%;display:block;max-height:620px;object-fit:cover}.memory-text{padding:14px 16px}.memory-text span{display:block;color:#e8cc82;font:700 10px Arial;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px}.memory-text strong{font-weight:normal;font-size:16px}
+.primary{border:0;border-radius:999px;padding:14px 26px;background:linear-gradient(135deg,#e8cc82,#c89d4e);color:#162238;font-weight:bold;cursor:pointer}
+.envelope{width:100%;max-width:410px;border:1px solid #ffffff33;background:linear-gradient(145deg,#f8e9d0,#ead0ad);color:#4b3540;border-radius:22px;padding:28px 20px;margin:42px 0 18px;cursor:pointer;box-shadow:0 18px 40px #0005;display:flex;flex-direction:column;align-items:center;gap:10px}
+.seal{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#b86c78;color:white;font-size:30px}.envelope span:nth-child(2){font-size:18px;font-weight:bold}.envelope small{font:12px Arial;color:#78636a}
+.letter{display:none;width:100%;text-align:left;background:#fbf7ef;color:#443b39;border-radius:22px;padding:28px 22px;line-height:1.85;font:15px/1.85 Arial}.letter p{margin-bottom:18px}.letter h3{color:#8d5969;margin:26px 0 10px;font-size:20px}.greeting{text-align:center;color:#6d3f51;font-size:19px!important;font-weight:bold}.closing{text-align:center;font-size:20px;font-weight:bold;color:#8d5969}.from{text-align:right;font-style:italic}
+.progress{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:#ffffff55}.active-dot{width:24px;border-radius:9px;background:#e8cc82}
+</style></head><body>
+<div class="moon">☾</div><main class="app">
+<section id="screen1" class="screen active"><div class="eyebrow">A little birthday surprise</div><h1>For Yashra 🌙</h1><p class="subtitle">Before the wishes begin… pop all three balloons.</p><div class="balloons"><button class="balloon b1" onclick="popBalloon(this)"></button><button class="balloon b2" onclick="popBalloon(this)"></button><button class="balloon b3" onclick="popBalloon(this)"></button></div><p class="hint">Tap each balloon 🎈</p></section>
+<section id="screen2" class="screen"><div class="eyebrow">One more little step</div><h2>Make a wish 🎂</h2><p class="subtitle">Tap the cake to blow out the candles.</p><button class="cake" onclick="blowCake()"><span class="cake-emoji">🎂</span></button><p class="hint">Tap the cake ✨</p></section>
+<section id="screen3" class="screen"><div class="eyebrow">A few memories</div><h2>Our Precious Moments 📸</h2><p class="subtitle">Some moments are ordinary until they become memories.</p><div class="gallery">
+<article class="memory"><video controls playsinline preload="metadata"><source src="assets/memory-video-1.mp4" type="video/mp4"></video><div class="memory-text"><span>Memory I</span><strong>Special moments, forever remembered 🌙</strong></div></article>
+<article class="memory"><video controls playsinline preload="metadata"><source src="assets/memory-video-2.mp4" type="video/mp4"></video><div class="memory-text"><span>Memory II</span><strong>A little piece of happiness ✨</strong></div></article>
+<article class="memory"><img src="assets/memory-1.jpg" alt="Memory"><div class="memory-text"><span>Memory III</span><strong>Beautiful days become beautiful memories 🌸</strong></div></article>
+<article class="memory"><img src="assets/memory-2.jpg" alt="Memory"><div class="memory-text"><span>Memory IV</span><strong>Moments worth keeping close 🌿</strong></div></article>
+<article class="memory"><img src="assets/memory-3.jpg" alt="Memory"><div class="memory-text"><span>Memory V</span><strong>May there always be more reasons to smile 🌷</strong></div></article></div><button class="primary" onclick="nextScreen(4)">Open Your Wishes 💌</button></section>
+<section id="screen4" class="screen"><div class="eyebrow">A sincere dua for you</div><h2>For You, Yashra 🌙</h2><p class="subtitle">Some wishes are better written from the heart.</p><button class="envelope" id="envelope" onclick="openLetter()"><span class="seal">✉</span><span>Tap to open your birthday letter</span><small>with lots of duas &amp; prayers</small></button><article class="letter" id="letter"><p class="greeting">🌙✨ Happy Birthday to you dear Yashra ✨🌙</p>
+<p>Today is a very special day because it is the day Allah blessed this world with a beautiful, kind, caring, and wonderful person like you. 🌷</p>
+<p><b>Happy Birthday, Yashra! 🎂🌙</b></p>
+<p>On your special day, I sincerely pray that Allah Almighty blesses you with a life full of happiness, peace, success, health, barakah, and countless beautiful moments. May Allah always keep you under His protection and guide you towards everything that is best for you. 🤲🏻🌸</p>
+<h3>🌸 A Special Dua for You</h3>
+<p>May Allah accept every halal and sincere dua that you have made, even those duas you have never shared with anyone. May He turn your dreams into reality and give you something even better than what you ask for. 🌙🤲🏻</p>
+<p>May Allah remove every difficulty from your life, replace every sadness with happiness, every worry with peace, and every hardship with ease. May your face always carry that beautiful smile. 🌷✨</p>
+<h3>📚 Your Success</h3>
+<p>May Allah open every door of success for you. Bless your studies, career, future plans, and every good goal you have. May your efforts never go to waste and may you reach places you once only dreamed about. 🌷</p>
+<h3>👨‍👩‍👧 A Special Dua for Your Parents</h3>
+<p>May Allah bless your parents with good health, long life, peace, happiness, and endless blessings. May He reward them for every sacrifice they have made and give you many opportunities to make them proud. 🤲🏻🌸</p>
+<h3>🌸 Dua for Your Sisters</h3>
+<p>May Allah bless all your sisters with happiness, health, success, and beautiful futures. May He protect them from every difficulty, bad intention, evil eye, and every kind of harm. 🌙🌺</p>
+<h3>🌙 A Special Dua for Our Friendship</h3>
+<p>May Allah always protect our beautiful bond. May He never allow misunderstandings, ego, jealousy, distance, or unnecessary problems to come between us. May He keep trust, respect, sincerity, care, and understanding between us. 🌿🌙</p>
+<p>I pray that no matter how much life changes, how busy we become, or how many years pass, the respect and sincerity between us always remain the same. 🤍</p>
+<h3>🤲🏻 My Dua for You</h3>
+<p>Ya Allah, bless Yashra with a beautiful life. 🌸 Give her peace in her heart. 🌙 Give her strength during difficult times. Give her happiness that never fades. 🌷 Give her success beyond her expectations. Give her health and protect her from every illness and harm. Protect her from evil eye, jealousy, bad intentions, and negativity. Bless her with halal rizq and endless barakah. Increase her in knowledge and wisdom. Make her dreams come true if they are good for her. Keep her family safe, happy, and united. Bless her parents with health, peace, and a long life. Bless her sisters with happiness and success. And always keep her close to Your mercy and guidance. 🤲🏻🌙</p>
+<p><b>Ameen Ya Rabb-ul-Alameen. 🌸</b></p>
+<p>Yashra, I hope this new year of your life brings you countless reasons to smile, beautiful memories, unexpected blessings, peaceful days, and opportunities that bring you closer to your dreams. 🌷✨</p>
+<p>May every coming year make you wiser, stronger, happier, and closer to Allah.</p>
+<p>Never forget how special and valuable you are. Keep your beautiful smile, keep your kind heart, and always believe that Allah has something beautiful planned for you. 🌙🌸</p>
+<p class="closing">🎂 Happy Birthday once again, Yashra! 🎂</p>
+<p>May Allah write your name among those who are successful in this world and successful in the Hereafter. 🤲🏻🌙</p>
+<p>May He give you a life filled with Iman, Sabr, Shukr, happiness, success, peace, love, and barakah. 🌷</p>
+<p>And may Allah always protect the beautiful bond we share and keep it sincere and strong. 🤍🌙</p>
+<p>Stay blessed, stay happy, keep smiling. 🌸✨</p>
+<p>Happy Birthday, Yashra. May Allah bless every chapter of your life with something more beautiful than the last. 🌙🌷</p>
+<p><b>Ameen, Ya Allah. 🤲🏻✨</b></p>
+<p class="from">— From, Irfan Ali 🤍</p></article></section>
+</main><div class="progress"><span class="dot active-dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><script>let poppedCount=0;
+function popBalloon(el){if(el.classList.contains("popped"))return;el.classList.add("popped");poppedCount++;if(poppedCount===3)setTimeout(()=>nextScreen(2),650)}
+function blowCake(){document.querySelectorAll(".flame").forEach(x=>x.style.opacity="0");setTimeout(()=>nextScreen(3),500)}
+function openLetter(){document.getElementById("envelope").style.display="none";document.getElementById("letter").style.display="block";window.scrollTo({top:0,behavior:"smooth"})}
+function nextScreen(n){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));document.getElementById("screen"+n).classList.add("active");document.querySelectorAll(".dot").forEach((d,i)=>d.classList.toggle("active-dot",i===n-1));window.scrollTo({top:0,behavior:"smooth"})}
+</script></body></html>
